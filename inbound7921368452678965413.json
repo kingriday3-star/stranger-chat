@@ -1,0 +1,1 @@
+{"dependencies":{"ws":"^8.18.0"},"description":"Anonymous one-to-one stranger text chat. No account, no message storage.","engines":{"node":">=18"},"main":"server.js","name":"stranger-chat","scripts":{"start":"node server.js"},"version":"1.0.0"}
